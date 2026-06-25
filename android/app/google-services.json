@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "160144030625",
+    "project_id": "pizza-drive-822",
+    "storage_bucket": "pizza-drive-822.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:160144030625:android:a0b5642524ecad7280e9e0",
+        "android_client_info": {
+          "package_name": "com.example.pizza_drive"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhhfKTyC1Dmbkm51wDcMBW188qFWk-n5I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
